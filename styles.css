@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", system-ui, sans-serif;
+    background: #ffffff;
+    color: #111827;
+}
+
+nav {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #f1f1f1;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffaa33;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 800;
+    color: #222;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 26px;
+    color: #222;
+}
+
+.cards {
+    width: 90%;
+    max-width: 1100px;
+    margin: 60px auto;
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+    background: #f5f4f3;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff8a00;
+}
+
+.card p {
+    font-size: 18px;
+    color: #666;
+}
+
+.registration-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    width: 350px;
+    max-width: 90%;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.registration-container h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.registration-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registration-form label {
+    text-align: left;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 500;
+}
+
+.registration-form input {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.registration-form input:focus {
+    border-color: #ffaa33;
+    outline: none;
+    box-shadow: 0 0 8px rgba(255,170,51,0.3);
+}
+
+.registration-form button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffaa33;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.registration-form button:hover {
+    background-color: #ff7700;
+}
+
+.header {
+    background: #0f172a;
+    padding: 32px 0;
+    text-align: center;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+.container {
+    max-width: 880px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+.news-block {
+    background: #ffffff;
+    padding: 64px 72px;
+    margin-bottom: 80px;
+    border-left: 6px solid #0f172a;
+}
+
+.news-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.category {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #0f172a;
+}
+
+.date {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.news-title {
+    font-family: "Georgia", serif;
+    font-size: 42px;
+    line-height: 1.25;
+    margin-bottom: 36px;
+}
+
+.news-text {
+    font-family: "Georgia", serif;
+    font-size: 21px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+    color: #1f2937;
+}
+
+.editor {
+    min-height: 100vh;
+    background: linear-gradient(#0f172a, #f8fafc);
+    padding: 40px 0;
+}
+
+textarea {
+    display: block;
+    margin: 40px auto;
+    width: 70%;
+    height: calc(100vh - 120px);
+    padding: 80px 72px;
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #1f2937;
+    border: 2px solid #d6cfc4;
+    border-radius: 18px;
+    resize: none;
+    outline: none;
+    background-color: #faf7f2;
+    background-image: linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px);
+    background-size: 100% 34px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+textarea::placeholder {
+    color: #9b9488;
+    font-style: italic;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 48px; }
+    .hero p { font-size: 20px; }
+    .news-block { padding: 40px 28px; }
+    .news-title { font-size: 32px; }
+    textarea { width: 90%; padding: 40px 32px; }
+}
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-weight: 800;
+    color: #222;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 26px;
+    color: #555;
+}
+
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff8a00;
+}
+
+.card p {
+    font-size: 18px;
+    color: #666;
+}
+html, body { background: linear-gradient( #0f172a,#f8fafc); }
+
+
+
+.tbc-logo {
+    position: fixed;      /* ეკრანზე ფიქსირებული */
+    top: 10px;            /* ზედა დაშორება */
+    left: 10px;           /* მარცხენა დაშორება */
+}
+
+.tbc-logo img {
+    width: 80px;          /* ზომა (შეიცვალე სურვილის მიხედვით) */
+    height: auto;
+}
+
+
+
+  
